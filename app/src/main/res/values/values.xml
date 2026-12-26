@@ -1,0 +1,9 @@
+<resources>
+    <color name="background">#FCF5F5</color>
+    <color name="icon_background">#FEF1F0</color>
+    <style name="Theme.Catcast" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>

@@ -1,0 +1,2 @@
+<!-- The ball is 54dp of the 72dp a launcher shows; the same in catcast and catcast manager. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:drawable="@drawable/logo" android:inset="23.15%" />

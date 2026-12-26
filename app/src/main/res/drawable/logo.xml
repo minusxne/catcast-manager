@@ -1,0 +1,12 @@
+<!-- assets/logo.svg as an Android drawable -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="512" android:viewportHeight="512">
+    <path android:fillColor="#F6BAB6" android:pathData="M16,256a240,240 0 1 0 480,0a240,240 0 1 0 -480,0Z" />
+    <path android:fillColor="#F09C98" android:pathData="M256,256L165.9,308.0L57.8,120.7A240,240 0 0 1 472.3,152.0L256.0,152.0Z" />
+    <path android:fillColor="#FBD9D6" android:pathData="M256,256L256.0,152.0L472.3,152.0A240,240 0 0 1 237.9,495.3L346.1,308.0Z" />
+    <group android:pivotX="256" android:pivotY="262" android:translateY="-6" android:scaleX="0.62" android:scaleY="0.62">
+        <path android:fillColor="#FFFFFF" android:strokeColor="#FFFFFF" android:strokeWidth="88" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M256,128C230,128 206,131 184,137C164,113 142,92 120,80C100,70 84,80 82,102C79,136 74,168 66,200C55,230 48,258 48,290C48,388 140,448 256,448C372,448 464,388 464,290C464,258 457,230 446,200C438,168 433,136 430,102C428,80 412,70 392,80C370,92 348,113 328,137C306,131 282,128 256,128Z" />
+        <path android:fillColor="#F08C89" android:pathData="M256,128C230,128 206,131 184,137C164,113 142,92 120,80C100,70 84,80 82,102C79,136 74,168 66,200C55,230 48,258 48,290C48,388 140,448 256,448C372,448 464,388 464,290C464,258 457,230 446,200C438,168 433,136 430,102C428,80 412,70 392,80C370,92 348,113 328,137C306,131 282,128 256,128Z" />
+        <path android:strokeColor="#4F2628" android:strokeWidth="22" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M118,304a34,34 0 0 0 68,0M326,304a34,34 0 0 0 68,0M212,346a22,22 0 0 0 44,0a22,22 0 0 0 44,0" />
+    </group>
+</vector>
